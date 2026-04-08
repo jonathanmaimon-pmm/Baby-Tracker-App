@@ -1,0 +1,14 @@
+{
+  "name": "lullaby",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "api:dev": "npm run dev -w apps/api",
+    "api:test": "npm run test -w apps/api",
+    "api:typecheck": "npm run typecheck -w apps/api",
+    "mobile:start": "npm run start -w apps/mobile"
+  }
+}
